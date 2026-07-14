@@ -1,0 +1,20 @@
+{
+    "job_name": "2026-07-14__23-37-34-map",
+    "verifier": {
+        "disable": true
+    },
+    "tasks": [
+        {
+            "path": "C:\\Users\\amank\\AppData\\Local\\Temp\\harbor-exec-map-tasks-wwx79188\\task-0001"
+        },
+        {
+            "path": "C:\\Users\\amank\\AppData\\Local\\Temp\\harbor-exec-map-tasks-wwx79188\\task-0002"
+        },
+        {
+            "path": "C:\\Users\\amank\\AppData\\Local\\Temp\\harbor-exec-map-tasks-wwx79188\\task-0003"
+        },
+        {
+            "path": "C:\\Users\\amank\\AppData\\Local\\Temp\\harbor-exec-map-tasks-wwx79188\\task-0004"
+        }
+    ]
+}

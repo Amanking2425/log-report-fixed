@@ -1,0 +1,32 @@
+{
+    "schema_version": 1,
+    "task": {
+        "name": "task-0002",
+        "type": "local",
+        "digest": "sha256:0a8ef19ba3209ef3ad8898260bc6c34281fbdd9e91f4be785fe2c336f88e7554",
+        "path": "C:\\Users\\amank\\AppData\\Local\\Temp\\harbor-exec-map-tasks-wwx79188\\task-0002"
+    },
+    "install_only": false,
+    "timeout_multiplier": 1.0,
+    "agent": {
+        "name": "oracle",
+        "skills": [],
+        "extra_allowed_hosts": [],
+        "kwargs": {},
+        "mcp_servers": []
+    },
+    "skills": [],
+    "environment": {
+        "type": "docker",
+        "force_build": false,
+        "delete": true,
+        "cpu_enforcement_policy": "auto",
+        "memory_enforcement_policy": "auto",
+        "extra_docker_compose": [],
+        "kwargs": {},
+        "extra_allowed_hosts": []
+    },
+    "verifier": {
+        "disable": true
+    }
+}

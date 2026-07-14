@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "C:\Users\amank\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\trial\trial.py", line 353, in run
+    await self._run()
+  File "C:\Users\amank\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\trial\single_step.py", line 41, in _run
+    await self._run_agent()
+  File "C:\Users\amank\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\trial\single_step.py", line 77, in _run_agent
+    await self._run_agent_phase(
+  File "C:\Users\amank\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\trial\trial.py", line 442, in _run_agent_phase
+    await asyncio.wait_for(
+  File "C:\Users\amank\AppData\Local\Programs\Python\Python312\Lib\asyncio\tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "C:\Users\amank\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\agents\oracle.py", line 95, in run
+    raise FileNotFoundError(f"Solution script not found: {solve_path}")
+FileNotFoundError: Solution script not found: C:\Users\amank\AppData\Local\Temp\harbor-exec-map-tasks-g9bmtjsd\task-0003\solution\solve.sh
